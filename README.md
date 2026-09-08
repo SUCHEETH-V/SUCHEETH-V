@@ -26,6 +26,8 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sucheeth-v&show_icons=true&locale=en" alt="sucheeth-v" /></p>
 
 <h3 align="left">Certifications:</h3>
+<em><h4>AWS Certified Solutions Architect Associate</h4></em>
+<div align="center"><img src="https://github.com/SUCHEETH-V/SUCHEETH-V/blob/main/certification/aws-saa-certification.jpg"> </div>
 <em><h4>AWS Certified Cloud Practitioner</h4></em>
 <div align="center"><img src="https://github.com/SUCHEETH-V/SUCHEETH-V/blob/main/certification/aws-certification.jpg"> </div>
 <em><h4>Google Cloud Certified Cloud Digital Leader</h4></em>
