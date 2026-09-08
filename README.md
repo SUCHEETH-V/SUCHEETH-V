@@ -6,7 +6,7 @@
 
 - 🌱 Currently upskilling in **AI** and exploring its **integration with DevOps** practices.
 
-- 👨‍💻 All of my projects are available at [https://github.com/SUCHEETH-V](https://github.com/SUCHEETH-V)
+<!-- - 👨‍💻 All of my projects are available at [https://github.com/SUCHEETH-V](https://github.com/SUCHEETH-V) -->
 
 - 💬 Ask me about **DevOps and Cloud technologies!**
 
