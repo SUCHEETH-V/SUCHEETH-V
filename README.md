@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sucheeth-v&label=Profile%20views&color=0e75b6&style=flat" alt="sucheeth-v" /> </p>
 
-- 🌱 I’m currently learning **GenAI.**
+- 🌱 Currently upskilling in **AI** and exploring its **integration with DevOps** practices.
 
 - 👨‍💻 All of my projects are available at [https://github.com/SUCHEETH-V](https://github.com/SUCHEETH-V)
 
